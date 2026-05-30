@@ -1,0 +1,96 @@
+[{
+  "_id": {
+    "$oid": "68d6d0a7016bdddcfc62228c"
+  },
+  "name": "Pizza",
+  "image_url": "uploads\\categories\\categoryImage-1759076471805-741647653.jpg",
+  "description": "Delicious pizzas with various toppings",
+  "isActive": true,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-26T17:43:03.223Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-28T16:21:11.809Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68d6d0a7016bdddcfc62228d"
+  },
+  "name": "Burger",
+  "image_url": "uploads\\categories\\categoryImage-1759076338552-811257134.jpg",
+  "description": "Juicy burgers with fresh ingredients",
+  "isActive": true,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-26T17:43:03.223Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-28T16:18:58.556Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68d6d0a7016bdddcfc62228e"
+  },
+  "name": "Pasta",
+  "image_url": "uploads\\categories\\categoryImage-1759076417038-559237265.jpg",
+  "description": "Italian pasta dishes",
+  "isActive": true,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-26T17:43:03.223Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-28T16:20:17.065Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68d6d0a7016bdddcfc62228f"
+  },
+  "name": "Salad",
+  "image_url": "uploads\\categories\\categoryImage-1759076486116-751365550.jpg",
+  "description": "Fresh and healthy salads",
+  "isActive": true,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-26T17:43:03.223Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-28T16:21:26.123Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68d6d0a7016bdddcfc622290"
+  },
+  "name": "Desserts",
+  "image_url": "uploads\\categories\\categoryImage-1759076383832-445316182.jpeg",
+  "description": "Sweet treats and desserts",
+  "isActive": true,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-26T17:43:03.223Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-28T16:19:43.837Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68d6d0a7016bdddcfc622291"
+  },
+  "name": "Beverages",
+  "image_url": "uploads\\categories\\categoryImage-1759076292647-371190027.jpg",
+  "description": "Refreshing drinks and beverages",
+  "isActive": true,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-26T17:43:03.224Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-28T16:18:12.652Z"
+  }
+}]

@@ -1,0 +1,54 @@
+[{
+  "_id": {
+    "$oid": "68d6d0a6016bdddcfc622282"
+  },
+  "name": "Admin User",
+  "email": "admin@tastecorner.com",
+  "password": "$2b$12$CwsVuS0KVx5AV2bgOoru0.jMx6O4J5PKNYgQ7d4FKpHV9cJmFq/jm",
+  "phone": "123-456-7890",
+  "role": "admin",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-09-26T17:43:02.542Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-26T17:43:02.542Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68d964793b609cca7e6c0205"
+  },
+  "name": "Fenu gorasiya",
+  "email": "fenu@gmail.com",
+  "password": "$2b$12$NJpHuQvZBMepY7EksCeaw.Dn8Wg5a7JHHAahNEbNRgdWglUskb84a",
+  "phone": "7894561230",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-09-28T16:38:17.835Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-28T16:38:17.835Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68d9f30bb06dcec65bf1321a"
+  },
+  "name": "Vidhi Limbachiya",
+  "email": "vidhi@gmail.com",
+  "password": "$2b$12$dC0h7FzV1WGO5PNu9rrMJua8zSQDjXDVzyKsn3PDXmBnLiHlhnrtm",
+  "phone": "1234567890",
+  "role": "customer",
+  "isActive": true,
+  "createdAt": {
+    "$date": "2025-09-29T02:46:35.676Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-29T02:46:35.676Z"
+  },
+  "__v": 0
+}]

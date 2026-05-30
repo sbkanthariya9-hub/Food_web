@@ -1,0 +1,37 @@
+[{
+  "_id": {
+    "$oid": "68d7fb39635b56afd68fd547"
+  },
+  "name": "Admin User",
+  "email": "admin@gmail.com",
+  "password": "admin@123",
+  "subject": "fghgh",
+  "message": "fghfhgfghhg",
+  "isRead": true,
+  "responded": false,
+  "createdAt": {
+    "$date": "2025-09-27T14:56:57.630Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-27T14:57:20.564Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68d964d63b609cca7e6c0218"
+  },
+  "name": "fenu",
+  "email": "fenu@gmail.com",
+  "subject": "food",
+  "message": "Hello",
+  "isRead": true,
+  "responded": false,
+  "createdAt": {
+    "$date": "2025-09-28T16:39:50.850Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-28T16:41:05.806Z"
+  },
+  "__v": 0
+}]

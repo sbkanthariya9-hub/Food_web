@@ -1,0 +1,430 @@
+[{
+  "_id": {
+    "$oid": "68d6d0a7016bdddcfc622293"
+  },
+  "name": "Margherita Pizza",
+  "description": "Classic pizza with tomato sauce, fresh mozzarella, and basil leaves. A timeless favorite that never disappoints.",
+  "price": 12.99,
+  "category": {
+    "$oid": "68d6d0a7016bdddcfc62228c"
+  },
+  "image_url": "uploads\\products\\productImage-1759075283997-369507352.jpeg",
+  "isAvailable": true,
+  "ingredients": [
+    "Tomato sauce",
+    "Mozzarella cheese",
+    "Fresh basil",
+    "Olive oil"
+  ],
+  "nutrition": {
+    "calories": 850,
+    "protein": 35,
+    "carbs": 95,
+    "fat": 28
+  },
+  "preparationTime": 15,
+  "spicyLevel": 0,
+  "tags": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-26T17:43:03.237Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-28T16:01:24.006Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68d6d0a7016bdddcfc622294"
+  },
+  "name": "Pepperoni Pizza",
+  "description": "Crispy pepperoni slices on a bed of melted cheese and tangy tomato sauce. Perfect for meat lovers.",
+  "price": 14.99,
+  "category": {
+    "$oid": "68d6d0a7016bdddcfc62228c"
+  },
+  "image_url": "uploads\\products\\productImage-1759076745785-69606930.jpg",
+  "isAvailable": true,
+  "ingredients": [
+    "Tomato sauce",
+    "Mozzarella cheese",
+    "Pepperoni",
+    "Olive oil"
+  ],
+  "nutrition": {
+    "calories": 920,
+    "protein": 38,
+    "carbs": 98,
+    "fat": 35
+  },
+  "preparationTime": 15,
+  "spicyLevel": 0,
+  "tags": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-26T17:43:03.237Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-28T16:25:45.791Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68d6d0a7016bdddcfc622295"
+  },
+  "name": "Classic Cheeseburger",
+  "description": "Juicy beef patty with melted cheese, crisp lettuce, ripe tomato, and our special sauce in a soft bun.",
+  "price": 9.99,
+  "category": {
+    "$oid": "68d6d0a7016bdddcfc62228d"
+  },
+  "image_url": "uploads\\products\\productImage-1759075596811-420432542.jpg",
+  "isAvailable": true,
+  "ingredients": [
+    "Beef patty",
+    "Cheddar cheese",
+    "Lettuce",
+    "Tomato",
+    "Special sauce",
+    "Bun"
+  ],
+  "nutrition": {
+    "calories": 650,
+    "protein": 30,
+    "carbs": 45,
+    "fat": 35
+  },
+  "preparationTime": 15,
+  "spicyLevel": 0,
+  "tags": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-26T17:43:03.237Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-28T16:06:36.831Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68d6d0a7016bdddcfc622296"
+  },
+  "name": "BBQ Bacon Burger",
+  "description": "Grilled beef patty with smoky BBQ sauce, crispy bacon, onion rings, and cheddar cheese.",
+  "price": 11.99,
+  "category": {
+    "$oid": "68d6d0a7016bdddcfc62228d"
+  },
+  "image_url": "uploads\\products\\productImage-1759075476690-932773799.jpg",
+  "isAvailable": true,
+  "ingredients": [
+    "Beef patty",
+    "Bacon",
+    "Cheddar cheese",
+    "BBQ sauce",
+    "Onion rings",
+    "Bun"
+  ],
+  "nutrition": {
+    "calories": 780,
+    "protein": 35,
+    "carbs": 52,
+    "fat": 42
+  },
+  "preparationTime": 15,
+  "spicyLevel": 0,
+  "tags": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-26T17:43:03.237Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-29T02:49:49.546Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68d6d0a7016bdddcfc622297"
+  },
+  "name": "Spaghetti Carbonara",
+  "description": "Creamy pasta with crispy bacon, eggs, parmesan cheese, and black pepper. Authentic Italian flavor.",
+  "price": 13.99,
+  "category": {
+    "$oid": "68d6d0a7016bdddcfc62228e"
+  },
+  "image_url": "uploads\\products\\productImage-1759076193401-516843152.jpg",
+  "isAvailable": true,
+  "ingredients": [
+    "Spaghetti",
+    "Bacon",
+    "Eggs",
+    "Parmesan cheese",
+    "Black pepper",
+    "Cream"
+  ],
+  "nutrition": {
+    "calories": 720,
+    "protein": 28,
+    "carbs": 85,
+    "fat": 32
+  },
+  "preparationTime": 15,
+  "spicyLevel": 0,
+  "tags": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-26T17:43:03.237Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-28T16:16:33.408Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68d6d0a7016bdddcfc622298"
+  },
+  "name": "Chicken Alfredo",
+  "description": "Fettuccine pasta with grilled chicken in a rich and creamy Alfredo sauce.",
+  "price": 15.99,
+  "category": {
+    "$oid": "68d6d0a7016bdddcfc62228e"
+  },
+  "image_url": "uploads\\products\\productImage-1759075402675-438055398.jpg",
+  "isAvailable": true,
+  "ingredients": [
+    "Fettuccine",
+    "Grilled chicken",
+    "Alfredo sauce",
+    "Parmesan cheese",
+    "Garlic"
+  ],
+  "nutrition": {
+    "calories": 680,
+    "protein": 32,
+    "carbs": 78,
+    "fat": 29
+  },
+  "preparationTime": 15,
+  "spicyLevel": 0,
+  "tags": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-26T17:43:03.237Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-28T16:03:22.681Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68d6d0a7016bdddcfc622299"
+  },
+  "name": "Caesar Salad",
+  "description": "Fresh romaine lettuce with parmesan cheese, croutons, and our homemade Caesar dressing.",
+  "price": 8.99,
+  "category": {
+    "$oid": "68d6d0a7016bdddcfc62228f"
+  },
+  "image_url": "uploads\\products\\productImage-1759075878167-419391321.jpg",
+  "isAvailable": true,
+  "ingredients": [
+    "Romaine lettuce",
+    "Parmesan cheese",
+    "Croutons",
+    "Caesar dressing",
+    "Lemon juice"
+  ],
+  "nutrition": {
+    "calories": 320,
+    "protein": 12,
+    "carbs": 18,
+    "fat": 22
+  },
+  "preparationTime": 15,
+  "spicyLevel": 0,
+  "tags": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-26T17:43:03.237Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-28T17:54:35.476Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68d6d0a7016bdddcfc62229a"
+  },
+  "name": "Greek Salad",
+  "description": "Crisp vegetables with feta cheese, olives, and Greek dressing. A healthy and refreshing choice.",
+  "price": 9.99,
+  "category": {
+    "$oid": "68d6d0a7016bdddcfc62228f"
+  },
+  "image_url": "uploads\\products\\productImage-1759075995163-403976207.jpg",
+  "isAvailable": true,
+  "ingredients": [
+    "Cucumber",
+    "Tomato",
+    "Red onion",
+    "Feta cheese",
+    "Olives",
+    "Greek dressing"
+  ],
+  "nutrition": {
+    "calories": 280,
+    "protein": 10,
+    "carbs": 15,
+    "fat": 20
+  },
+  "preparationTime": 15,
+  "spicyLevel": 0,
+  "tags": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-26T17:43:03.238Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-28T16:13:15.169Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68d6d0a7016bdddcfc62229b"
+  },
+  "name": "Chocolate Brownie",
+  "description": "Rich, fudgy chocolate brownie with walnuts, served warm with vanilla ice cream.",
+  "price": 6.99,
+  "category": {
+    "$oid": "68d6d0a7016bdddcfc622290"
+  },
+  "image_url": "uploads\\products\\productImage-1759075575554-298851588.jpg",
+  "isAvailable": true,
+  "ingredients": [
+    "Chocolate",
+    "Flour",
+    "Butter",
+    "Sugar",
+    "Walnuts",
+    "Vanilla ice cream"
+  ],
+  "nutrition": {
+    "calories": 450,
+    "protein": 6,
+    "carbs": 65,
+    "fat": 20
+  },
+  "preparationTime": 15,
+  "spicyLevel": 0,
+  "tags": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-26T17:43:03.238Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-28T16:06:15.567Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68d6d0a7016bdddcfc62229c"
+  },
+  "name": "New York Cheesecake",
+  "description": "Creamy cheesecake with graham cracker crust and strawberry topping.",
+  "price": 7.99,
+  "category": {
+    "$oid": "68d6d0a7016bdddcfc622290"
+  },
+  "image_url": "uploads\\products\\productImage-1759075644917-770689235.jpg",
+  "isAvailable": true,
+  "ingredients": [
+    "Cream cheese",
+    "Graham crackers",
+    "Sugar",
+    "Eggs",
+    "Strawberry topping"
+  ],
+  "nutrition": {
+    "calories": 520,
+    "protein": 8,
+    "carbs": 45,
+    "fat": 35
+  },
+  "preparationTime": 15,
+  "spicyLevel": 0,
+  "tags": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-26T17:43:03.238Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-28T16:07:24.932Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68d6d0a7016bdddcfc62229d"
+  },
+  "name": "Fresh Orange Juice",
+  "description": "Freshly squeezed orange juice, packed with vitamin C and natural sweetness.",
+  "price": 3.99,
+  "category": {
+    "$oid": "68d6d0a7016bdddcfc622291"
+  },
+  "image_url": "uploads\\products\\productImage-1759075250947-177432344.jpeg",
+  "isAvailable": true,
+  "ingredients": [
+    "Fresh oranges"
+  ],
+  "nutrition": {
+    "calories": 110,
+    "protein": 2,
+    "carbs": 26,
+    "fat": 0
+  },
+  "preparationTime": 15,
+  "spicyLevel": 0,
+  "tags": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-26T17:43:03.238Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-28T16:00:50.955Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68d6d0a7016bdddcfc62229e"
+  },
+  "name": "Iced Coffee",
+  "description": "Chilled coffee with milk and your choice of sweetness level. Perfect for hot days.",
+  "price": 4.99,
+  "category": {
+    "$oid": "68d6d0a7016bdddcfc622291"
+  },
+  "image_url": "uploads\\products\\productImage-1759076103138-482951816.jpg",
+  "isAvailable": true,
+  "ingredients": [
+    "Coffee",
+    "Milk",
+    "Ice",
+    "Sugar syrup"
+  ],
+  "nutrition": {
+    "calories": 80,
+    "protein": 3,
+    "carbs": 12,
+    "fat": 2
+  },
+  "preparationTime": 15,
+  "spicyLevel": 0,
+  "tags": [],
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-09-26T17:43:03.238Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-28T16:15:03.145Z"
+  }
+}]

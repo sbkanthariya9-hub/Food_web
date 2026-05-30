@@ -1,0 +1,717 @@
+[{
+  "_id": {
+    "$oid": "68d627230e8bd86dbc2d33a3"
+  },
+  "user": {
+    "$oid": "68d624efacaad1ef3fd8835f"
+  },
+  "items": [
+    {
+      "product": {
+        "$oid": "68d624efacaad1ef3fd88376"
+      },
+      "name": "Caesar Salad",
+      "price": 8.99,
+      "quantity": 1,
+      "image_url": "uploads/products/caesar-salad.jpg",
+      "specialInstructions": "",
+      "_id": {
+        "$oid": "68d627230e8bd86dbc2d33a4"
+      }
+    }
+  ],
+  "totalAmount": 8.99,
+  "shippingAddress": {
+    "name": "Admin User",
+    "email": "admin@tastecorner.com",
+    "phone": "01234567890",
+    "address": "addcvg",
+    "city": "hgfh",
+    "state": "fhfg",
+    "zipCode": "564565"
+  },
+  "status": "confirmed",
+  "paymentMethod": "cash",
+  "paymentStatus": "pending",
+  "deliveryInstructions": "jhggh",
+  "createdAt": {
+    "$date": "2025-09-26T05:39:47.789Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-26T05:59:55.277Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68d631f0003d2669dd44860e"
+  },
+  "user": {
+    "$oid": "68d624efacaad1ef3fd8835f"
+  },
+  "items": [
+    {
+      "product": {
+        "$oid": "68d624efacaad1ef3fd88373"
+      },
+      "name": "BBQ Bacon Burger",
+      "price": 11.99,
+      "quantity": 1,
+      "image_url": "uploads\\products\\productImage-1758867129734-196051842.jpg",
+      "specialInstructions": "",
+      "_id": {
+        "$oid": "68d631f0003d2669dd44860f"
+      }
+    }
+  ],
+  "totalAmount": 11.99,
+  "shippingAddress": {
+    "name": "Admin User",
+    "email": "admin@tastecorner.com",
+    "phone": "01234567890",
+    "address": "dfgf",
+    "city": "hgfh",
+    "state": "fhfg",
+    "zipCode": "564565"
+  },
+  "status": "pending",
+  "paymentMethod": "cash",
+  "paymentStatus": "pending",
+  "deliveryInstructions": "",
+  "createdAt": {
+    "$date": "2025-09-26T06:25:52.344Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-26T06:25:52.344Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68d6334e003d2669dd44868e"
+  },
+  "user": {
+    "$oid": "68d624efacaad1ef3fd8835f"
+  },
+  "items": [
+    {
+      "product": {
+        "$oid": "68d624efacaad1ef3fd88373"
+      },
+      "name": "BBQ Bacon Burger",
+      "price": 11.99,
+      "quantity": 1,
+      "image_url": "uploads\\products\\productImage-1758867129734-196051842.jpg",
+      "specialInstructions": "",
+      "_id": {
+        "$oid": "68d6334e003d2669dd44868f"
+      }
+    }
+  ],
+  "totalAmount": 11.99,
+  "shippingAddress": {
+    "name": "Admin User",
+    "email": "admin@tastecorner.com",
+    "phone": "01234567890",
+    "address": "fggf",
+    "city": "hgfh",
+    "state": "fhfg",
+    "zipCode": "564565"
+  },
+  "status": "pending",
+  "paymentMethod": "cash",
+  "paymentStatus": "pending",
+  "deliveryInstructions": "",
+  "createdAt": {
+    "$date": "2025-09-26T06:31:42.641Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-26T06:31:42.641Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68d6363b003d2669dd448725"
+  },
+  "user": {
+    "$oid": "68d63617003d2669dd448717"
+  },
+  "items": [
+    {
+      "product": {
+        "$oid": "68d624efacaad1ef3fd88373"
+      },
+      "name": "BBQ Bacon Burger",
+      "price": 11.99,
+      "quantity": 2,
+      "image_url": "uploads\\products\\productImage-1758867129734-196051842.jpg",
+      "specialInstructions": "",
+      "_id": {
+        "$oid": "68d6363b003d2669dd448726"
+      }
+    }
+  ],
+  "totalAmount": 23.98,
+  "shippingAddress": {
+    "name": "abc",
+    "email": "godi@lelo.com",
+    "phone": "01234567890",
+    "address": "dhfd",
+    "city": "hgfh",
+    "state": "fhfg",
+    "zipCode": "564565"
+  },
+  "status": "pending",
+  "paymentMethod": "cash",
+  "paymentStatus": "pending",
+  "deliveryInstructions": "",
+  "createdAt": {
+    "$date": "2025-09-26T06:44:11.783Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-26T06:44:11.783Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68d63829003d2669dd4487d8"
+  },
+  "user": {
+    "$oid": "68d624efacaad1ef3fd8835f"
+  },
+  "items": [
+    {
+      "product": {
+        "$oid": "68d624efacaad1ef3fd88373"
+      },
+      "name": "BBQ Bacon Burger",
+      "price": 11.99,
+      "quantity": 1,
+      "image_url": "uploads\\products\\productImage-1758867129734-196051842.jpg",
+      "specialInstructions": "",
+      "_id": {
+        "$oid": "68d63829003d2669dd4487d9"
+      }
+    }
+  ],
+  "totalAmount": 11.99,
+  "shippingAddress": {
+    "name": "Admin User",
+    "email": "admin@tastecorner.com",
+    "phone": "01234567890",
+    "address": "addcvg",
+    "city": "hgfh",
+    "state": "fhfg",
+    "zipCode": "564565"
+  },
+  "status": "pending",
+  "paymentMethod": "cash",
+  "paymentStatus": "pending",
+  "deliveryInstructions": "jhggh",
+  "createdAt": {
+    "$date": "2025-09-26T06:52:25.610Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-26T06:52:25.610Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68d6386b003d2669dd448812"
+  },
+  "user": {
+    "$oid": "68d63617003d2669dd448717"
+  },
+  "items": [
+    {
+      "product": {
+        "$oid": "68d624efacaad1ef3fd88376"
+      },
+      "name": "Caesar Salad",
+      "price": 8.99,
+      "quantity": 1,
+      "image_url": "uploads/products/caesar-salad.jpg",
+      "specialInstructions": "",
+      "_id": {
+        "$oid": "68d6386b003d2669dd448813"
+      }
+    }
+  ],
+  "totalAmount": 8.99,
+  "shippingAddress": {
+    "name": "abc",
+    "email": "godi@lelo.com",
+    "phone": "01234567890",
+    "address": "addcvg",
+    "city": "hgfh",
+    "state": "fhfg",
+    "zipCode": "564565"
+  },
+  "status": "pending",
+  "paymentMethod": "cash",
+  "paymentStatus": "pending",
+  "deliveryInstructions": "jhggh",
+  "createdAt": {
+    "$date": "2025-09-26T06:53:31.868Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-26T06:53:31.868Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68d6d7993bee67daa775874c"
+  },
+  "user": {
+    "$oid": "68d6d0a6016bdddcfc622282"
+  },
+  "items": [
+    {
+      "product": {
+        "$oid": "68d6d0a7016bdddcfc62229b"
+      },
+      "name": "Chocolate Brownie",
+      "price": 6.99,
+      "quantity": 1,
+      "image_url": "uploads/products/brownie.jpg",
+      "specialInstructions": "",
+      "_id": {
+        "$oid": "68d6d7993bee67daa775874d"
+      }
+    }
+  ],
+  "totalAmount": 6.99,
+  "shippingAddress": {
+    "name": "Admin User",
+    "email": "admin@tastecorner.com",
+    "phone": "01234567890",
+    "address": "fggf",
+    "city": "hgfh",
+    "state": "fhfg",
+    "zipCode": "564565"
+  },
+  "status": "pending",
+  "paymentMethod": "cash",
+  "paymentStatus": "pending",
+  "deliveryInstructions": "",
+  "createdAt": {
+    "$date": "2025-09-26T18:12:41.041Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-26T18:12:41.041Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68d7c674d24c5542972c02fe"
+  },
+  "user": {
+    "$oid": "68d6d0a6016bdddcfc622282"
+  },
+  "items": [
+    {
+      "product": {
+        "$oid": "68d6d0a7016bdddcfc622296"
+      },
+      "name": "BBQ Bacon Burger",
+      "price": 11.99,
+      "quantity": 1,
+      "image_url": "uploads/products/bbq-burger.jpg",
+      "specialInstructions": "",
+      "_id": {
+        "$oid": "68d7c674d24c5542972c02ff"
+      }
+    }
+  ],
+  "totalAmount": 11.99,
+  "shippingAddress": {
+    "name": "Admin User",
+    "email": "admin@tastecorner.com",
+    "phone": "01234567890",
+    "address": "fhfhfh",
+    "city": "hgfh",
+    "state": "fhfg",
+    "zipCode": "564565"
+  },
+  "status": "confirmed",
+  "paymentMethod": "cash",
+  "paymentStatus": "pending",
+  "deliveryInstructions": "",
+  "createdAt": {
+    "$date": "2025-09-27T11:11:48.882Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-27T11:32:42.143Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68d7efb41054edfc6b126131"
+  },
+  "user": {
+    "$oid": "68d6d0a6016bdddcfc622282"
+  },
+  "items": [
+    {
+      "product": {
+        "$oid": "68d6d0a7016bdddcfc622296"
+      },
+      "name": "BBQ Bacon Burger",
+      "price": 11.99,
+      "quantity": 1,
+      "image_url": "uploads/products/bbq-burger.jpg",
+      "specialInstructions": "",
+      "_id": {
+        "$oid": "68d7efb41054edfc6b126132"
+      }
+    }
+  ],
+  "totalAmount": 11.99,
+  "shippingAddress": {
+    "name": "Admin User",
+    "email": "admin@tastecorner.com",
+    "phone": "01234567890",
+    "address": "fgugf",
+    "city": "hgfh",
+    "state": "fhfg",
+    "zipCode": "564565"
+  },
+  "status": "pending",
+  "paymentMethod": "cash",
+  "paymentStatus": "pending",
+  "deliveryInstructions": "",
+  "createdAt": {
+    "$date": "2025-09-27T14:07:48.119Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-27T14:07:48.119Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68d7f35b70b95681da91b652"
+  },
+  "user": {
+    "$oid": "68d6d0a6016bdddcfc622282"
+  },
+  "items": [
+    {
+      "product": {
+        "$oid": "68d6d0a7016bdddcfc622299"
+      },
+      "name": "Caesar Salad",
+      "price": 8.99,
+      "quantity": 1,
+      "image_url": "uploads/products/caesar-salad.jpg",
+      "specialInstructions": "",
+      "_id": {
+        "$oid": "68d7f35b70b95681da91b653"
+      }
+    }
+  ],
+  "totalAmount": 8.99,
+  "shippingAddress": {
+    "name": "Admin User",
+    "email": "admin@tastecorner.com",
+    "phone": "6754567765",
+    "address": "tyhfgfhg",
+    "city": "567765",
+    "state": "675675",
+    "zipCode": "65765"
+  },
+  "status": "pending",
+  "paymentMethod": "cash",
+  "paymentStatus": "pending",
+  "deliveryInstructions": "ghjjhg",
+  "createdAt": {
+    "$date": "2025-09-27T14:23:23.612Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-27T14:23:23.612Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68d7f4cc70b95681da91b79d"
+  },
+  "user": {
+    "$oid": "68d6d0a6016bdddcfc622282"
+  },
+  "items": [
+    {
+      "product": {
+        "$oid": "68d6d0a7016bdddcfc622299"
+      },
+      "name": "Caesar Salad",
+      "price": 8.99,
+      "quantity": 1,
+      "image_url": "uploads\\products\\productImage-1758983299663-692889597.jpg",
+      "specialInstructions": "",
+      "_id": {
+        "$oid": "68d7f4cc70b95681da91b79e"
+      }
+    }
+  ],
+  "totalAmount": 8.99,
+  "shippingAddress": {
+    "name": "Admin User",
+    "email": "admin@tastecorner.com",
+    "phone": "6754567765",
+    "address": "hgdfhg",
+    "city": "fgdh",
+    "state": "dfhg",
+    "zipCode": "654654"
+  },
+  "status": "preparing",
+  "paymentMethod": "cash",
+  "paymentStatus": "pending",
+  "deliveryInstructions": "fgh",
+  "createdAt": {
+    "$date": "2025-09-27T14:29:32.225Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-27T14:31:01.828Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68d7fad6635b56afd68fd413"
+  },
+  "user": {
+    "$oid": "68d6d0a6016bdddcfc622282"
+  },
+  "items": [
+    {
+      "product": {
+        "$oid": "68d6d0a7016bdddcfc622299"
+      },
+      "name": "Caesar Salad",
+      "price": 8.99,
+      "quantity": 1,
+      "image_url": "uploads\\products\\productImage-1758983299663-692889597.jpg",
+      "specialInstructions": "",
+      "_id": {
+        "$oid": "68d7fad6635b56afd68fd414"
+      }
+    }
+  ],
+  "totalAmount": 8.99,
+  "shippingAddress": {
+    "name": "Admin User",
+    "email": "admin@tastecorner.com",
+    "phone": "6754567765",
+    "address": "hgdfhg",
+    "city": "fgdh",
+    "state": "dfhg",
+    "zipCode": "654654"
+  },
+  "status": "pending",
+  "paymentMethod": "cash",
+  "paymentStatus": "pending",
+  "deliveryInstructions": "",
+  "createdAt": {
+    "$date": "2025-09-27T14:55:18.509Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-27T14:55:18.509Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68d970bc3b609cca7e6c0561"
+  },
+  "user": {
+    "$oid": "68d6d0a6016bdddcfc622282"
+  },
+  "items": [
+    {
+      "product": {
+        "$oid": "68d6d0a7016bdddcfc62229d"
+      },
+      "name": "Fresh Orange Juice",
+      "price": 3.99,
+      "quantity": 4,
+      "image_url": "uploads\\products\\productImage-1759075250947-177432344.jpeg",
+      "specialInstructions": "",
+      "_id": {
+        "$oid": "68d970bc3b609cca7e6c0562"
+      }
+    },
+    {
+      "product": {
+        "$oid": "68d6d0a7016bdddcfc622294"
+      },
+      "name": "Pepperoni Pizza",
+      "price": 14.99,
+      "quantity": 1,
+      "image_url": "uploads\\products\\productImage-1759076745785-69606930.jpg",
+      "specialInstructions": "",
+      "_id": {
+        "$oid": "68d970bc3b609cca7e6c0563"
+      }
+    }
+  ],
+  "totalAmount": 30.950000000000003,
+  "shippingAddress": {
+    "name": "Admin User",
+    "email": "admin@tastecorner.com",
+    "phone": "6754567765",
+    "address": "hgdfhg",
+    "city": "fgdh",
+    "state": "dfhg",
+    "zipCode": "654654"
+  },
+  "status": "pending",
+  "paymentMethod": "cash",
+  "paymentStatus": "pending",
+  "deliveryInstructions": "",
+  "createdAt": {
+    "$date": "2025-09-28T17:30:36.363Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-28T17:30:36.363Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68d9e741d17c61a68cc714d0"
+  },
+  "user": {
+    "$oid": "68d964793b609cca7e6c0205"
+  },
+  "items": [
+    {
+      "product": {
+        "$oid": "68d6d0a7016bdddcfc62229b"
+      },
+      "name": "Chocolate Brownie",
+      "price": 6.99,
+      "quantity": 1,
+      "image_url": "uploads\\products\\productImage-1759075575554-298851588.jpg",
+      "specialInstructions": "",
+      "_id": {
+        "$oid": "68d9e741d17c61a68cc714d1"
+      }
+    }
+  ],
+  "totalAmount": 6.99,
+  "shippingAddress": {
+    "name": "Fenu gorasiya",
+    "email": "fenu@gmail.com",
+    "phone": "6754567765",
+    "address": "amroli",
+    "city": "surat",
+    "state": "gujarat",
+    "zipCode": "654654"
+  },
+  "status": "pending",
+  "paymentMethod": "digital_wallet",
+  "paymentStatus": "pending",
+  "deliveryInstructions": "",
+  "createdAt": {
+    "$date": "2025-09-29T01:56:17.372Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-29T01:56:17.372Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68d9f10bb06dcec65bf13095"
+  },
+  "user": {
+    "$oid": "68d6d0a6016bdddcfc622282"
+  },
+  "items": [
+    {
+      "product": {
+        "$oid": "68d6d0a7016bdddcfc622299"
+      },
+      "name": "Caesar Salad",
+      "price": 8.99,
+      "quantity": 2,
+      "image_url": "uploads\\products\\productImage-1759075878167-419391321.jpg",
+      "specialInstructions": "",
+      "_id": {
+        "$oid": "68d9f10bb06dcec65bf13096"
+      }
+    }
+  ],
+  "totalAmount": 17.98,
+  "shippingAddress": {
+    "name": "Admin User",
+    "email": "admin@tastecorner.com",
+    "phone": "6754567765",
+    "address": "hgdfhg",
+    "city": "fgdh",
+    "state": "dfhg",
+    "zipCode": "654654"
+  },
+  "status": "pending",
+  "paymentMethod": "cash",
+  "paymentStatus": "pending",
+  "deliveryInstructions": "",
+  "createdAt": {
+    "$date": "2025-09-29T02:38:03.081Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-29T02:38:03.081Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68d9fa35b06dcec65bf13444"
+  },
+  "user": {
+    "$oid": "68d964793b609cca7e6c0205"
+  },
+  "items": [
+    {
+      "product": {
+        "$oid": "68d6d0a7016bdddcfc62229d"
+      },
+      "name": "Fresh Orange Juice",
+      "price": 3.99,
+      "quantity": 1,
+      "image_url": "uploads\\products\\productImage-1759075250947-177432344.jpeg",
+      "specialInstructions": "",
+      "_id": {
+        "$oid": "68d9fa35b06dcec65bf13445"
+      }
+    }
+  ],
+  "totalAmount": 3.99,
+  "shippingAddress": {
+    "name": "Fenu gorasiya",
+    "email": "fenu@gmail.com",
+    "phone": "6754567765",
+    "address": "hgdfhg",
+    "city": "fgdh",
+    "state": "dfhg",
+    "zipCode": "654654"
+  },
+  "status": "pending",
+  "paymentMethod": "cash",
+  "paymentStatus": "pending",
+  "deliveryInstructions": "",
+  "createdAt": {
+    "$date": "2025-09-29T03:17:09.775Z"
+  },
+  "updatedAt": {
+    "$date": "2025-09-29T03:17:09.775Z"
+  },
+  "__v": 0
+}]
